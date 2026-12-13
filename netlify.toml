@@ -1,0 +1,4 @@
+# Static site, no build step. Publish dir holds the deployable files only,
+# so .venv/ and other dev tooling never reach Netlify.
+[build]
+  publish = "website"

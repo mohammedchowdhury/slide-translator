@@ -1,0 +1,9 @@
+# Cache policy for Netlify (this file deploys with the site)
+/vendor/*
+  Cache-Control: public, max-age=31536000, immutable
+/*.js
+  Cache-Control: public, max-age=3600
+/*.css
+  Cache-Control: public, max-age=86400
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
